@@ -26,9 +26,3 @@ Concluí que o autoconhecimento é um processo contínuo, que depende da reflex�
 ## 4. Objetivo da atividade
 
 Desenvolver o autoconhecimento, identificar diferentes aspectos da personalidade e compreender como a percepção individual pode ser diferente da percepção das outras pessoas, reconhecendo a importância da comunicação e das relações interpessoais.
-
----
-
-**Atividade escolar — Janela de Johari**
-
-*Tema: Autoconhecimento e desenvolvimento pessoal.*
